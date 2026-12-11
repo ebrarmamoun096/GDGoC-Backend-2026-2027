@@ -1,0 +1,75 @@
+* {
+    font-family: Arial, sans-serif;
+}
+
+p {
+    color: rgb(25, 25, 83);
+}
+
+.note {
+    color: rgb(255, 166, 166);
+    background-color: purple;
+}
+
+#special {
+    color: rgb(150, 59, 59);
+    background-color: orange;
+}
+
+h4, h5 {
+    color: rgb(4, 43, 4);
+    background-color: rgb(162, 162, 35);
+}
+
+.parent > * {
+    border: 1px solid rgb(133, 58, 58);
+    margin: 5px;
+}
+
+.parent > p {
+    color: rgb(193, 114, 114);
+    background-color: rgb(17, 93, 93);
+}
+
+
+.parent > div {
+    color: white;
+    background-color: rgb(102, 11, 29);
+}
+
+h2 + p {
+    color: white;
+    background-color: rgb(6, 69, 6);
+}
+
+
+.first-box + div {
+    color: black;
+    background-color: rgb(150, 130, 17);
+}
+
+.title ~ p {
+    color: white;
+    background-color: rgb(60, 52, 114);
+}
+
+#start ~ div {
+    color: white;
+    background-color: rgb(148, 57, 41);
+}
+
+
+h3 ~ span {
+    color: rgb(129, 58, 58);
+    background-color: rgb(255, 172, 183);
+}
+
+.list-box p:first-child {
+    color: rgb(159, 79, 79);
+    background-color: rgb(0, 0, 99);
+}
+
+.list-box p:last-child {
+    color: white;
+    background-color: rgb(111, 2, 2);
+}
